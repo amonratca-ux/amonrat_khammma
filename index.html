@@ -1,0 +1,256 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Resume</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Font Prompt -->
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <style>
+        body {
+            font-family: 'Prompt', sans-serif;
+            background: #eef6ff;
+            color: #34495e;
+        }
+
+        .sidebar {
+            background: linear-gradient(180deg, #4a90e2, #2866a8);
+            min-height: 100vh;
+            color: white;
+            padding: 35px 25px;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid white;
+            background: #dceeff;
+        }
+
+        .nav-link {
+            color: #eaf4ff;
+            padding: 12px 15px;
+            border-radius: 10px;
+            margin-bottom: 8px;
+            transition: 0.3s;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            background: white;
+            color: #397fca;
+        }
+
+        .content {
+            padding: 45px;
+        }
+
+        .resume-card {
+            background: white;
+            border-radius: 18px;
+            padding: 28px;
+            margin-bottom: 25px;
+            box-shadow: 0 5px 20px rgba(60, 120, 180, 0.08);
+        }
+
+        .section-title {
+            color: #397fca;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .skill-badge {
+            background: #e5f2ff;
+            color: #397fca;
+            padding: 9px 16px;
+            border-radius: 20px;
+            margin: 5px;
+            display: inline-block;
+        }
+
+        .contact-icon {
+            color: #b9ddff;
+            margin-right: 10px;
+        }
+
+        .btn-blue {
+            background: #4a90e2;
+            color: white;
+            border-radius: 25px;
+            padding: 10px 25px;
+        }
+
+        .btn-blue:hover {
+            background: #2866a8;
+            color: white;
+        }
+
+        @media (max-width: 767px) {
+            .sidebar {
+                min-height: auto;
+            }
+            .content {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container-fluid">
+    <div class="row">
+
+        <!-- LEFT SIDEBAR NAVBAR -->
+        <aside class="col-md-3 col-lg-3 sidebar">
+
+            <div class="text-center mb-4">
+                <img src="m.png"
+                     class="profile-img mb-3" alt="Profile">
+
+                <h4 class="fw-semibold">Amonrat</h4>
+                <p class="small">Student | Creative Designer</p>
+            </div>
+
+            <hr class="border-light">
+
+            <nav class="nav flex-column">
+                <a class="nav-link active" href="#about">
+                    <i class="bi bi-person me-2"></i> About Me
+                </a>
+
+                <a class="nav-link" href="#education">
+                    <i class="bi bi-mortarboard me-2"></i> Education
+                </a>
+
+                <a class="nav-link" href="#skills">
+                    <i class="bi bi-stars me-2"></i> Skills
+                </a>
+
+                <a class="nav-link" href="#experience">
+                    <i class="bi bi-briefcase me-2"></i> Experience
+                </a>
+
+                <a class="nav-link" href="#contact">
+                    <i class="bi bi-envelope me-2"></i> Contact
+                </a>
+            </nav>
+
+            <hr class="border-light mt-4">
+
+            <div class="small">
+                <p><i class="bi bi-envelope contact-icon"></i> amonrat.ca@rmuti.ac.th</p>
+                <p><i class="bi bi-telephone contact-icon"></i> 08X-XXX-XXXX</p>
+                <p><i class="bi bi-geo-alt contact-icon"></i> Nakhon Ratchasima</p>
+            </div>
+
+        </aside>
+
+        <!-- RIGHT CONTENT -->
+        <main class="col-md-9 col-lg-9 content">
+
+            <!-- ABOUT -->
+            <section id="about" class="resume-card">
+                <h3 class="section-title">
+                    <i class="bi bi-person-circle me-2"></i>
+                    About Me
+                </h3>
+
+                <h2 class="fw-semibold">Hello, I'm Amonrat !</h2>
+
+                <p class="text-muted">
+                    สวัสดีค่ะ ฉันเป็นนักศึกษาที่มีความสนใจด้านเทคโนโลยี
+                    การออกแบบเว็บไซต์ และการสร้างสรรค์สื่อดิจิทัล
+                    ชอบเรียนรู้สิ่งใหม่ ๆ และพร้อมพัฒนาทักษะของตนเองอยู่เสมอ
+                </p>
+
+                <a href="#contact" class="btn btn-blue mt-2">
+                    Contact Me <i class="bi bi-arrow-right ms-1"></i>
+                </a>
+            </section>
+
+            <!-- EDUCATION -->
+            <section id="education" class="resume-card">
+                <h3 class="section-title">
+                    <i class="bi bi-mortarboard me-2"></i>
+                    Education
+                </h3>
+
+                <h5 class="fw-semibold">มหาวิทยาลัยเทคโนโลยีราชมงคลอีสาน</h5>
+                <p class="text-primary mb-1">สาขาวิชาระบบสารสนเทศ</p>
+                <p class="text-muted small">ระดับปริญญาตรี</p>
+            </section>
+
+            <!-- SKILLS -->
+            <section id="skills" class="resume-card">
+                <h3 class="section-title">
+                    <i class="bi bi-stars me-2"></i>
+                    My Skills
+                </h3>
+
+                <span class="skill-badge">HTML</span>
+                <span class="skill-badge">CSS</span>
+                <span class="skill-badge">Bootstrap 5</span>
+                <span class="skill-badge">Java</span>
+                <span class="skill-badge">Figma</span>
+                <span class="skill-badge">Canva</span>
+            </section>
+
+            <!-- EXPERIENCE -->
+            <section id="experience" class="resume-card">
+                <h3 class="section-title">
+                    <i class="bi bi-briefcase me-2"></i>
+                    Experience & Projects
+                </h3>
+
+                <h5>Website Design</h5>
+                <p class="text-muted">
+                    ออกแบบหน้าเว็บไซต์ด้วย HTML, CSS และ Bootstrap 5
+                </p>
+
+                <h5>Graphic Design</h5>
+                <p class="text-muted">
+                    ออกแบบสื่อประชาสัมพันธ์และงานกราฟิกด้วย Canva
+                </p>
+            </section>
+
+            <!-- CONTACT -->
+            <section id="contact" class="resume-card">
+                <h3 class="section-title">
+                    <i class="bi bi-chat-dots me-2"></i>
+                    Contact Me
+                </h3>
+
+                <p><i class="bi bi-envelope text-primary me-2"></i>
+                    example@email.com</p>
+
+                <p><i class="bi bi-telephone text-primary me-2"></i>
+                    08X-XXX-XXXX</p>
+
+                <p><i class="bi bi-geo-alt text-primary me-2"></i>
+                    Nakhon Ratchasima, Thailand</p>
+            </section>
+
+            <footer class="text-center text-muted small">
+                © 2026 My Resume | Designed with Bootstrap 5
+            </footer>
+
+        </main>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
